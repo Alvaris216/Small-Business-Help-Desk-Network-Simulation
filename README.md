@@ -33,12 +33,13 @@ In this image it shows the creation of dhcp pools for the IT and Callcenter Swit
 
 
 <img width="1241" height="730" alt="Small Business Help Desk Network Lab configure DHCP POOLS" src="https://github.com/user-attachments/assets/eacedba8-8a35-41d2-8a21-cbba0598a20a" />
+
+
 This image shows what happens when one of the pcs fails to reach the dhcp server. Automatic private adressing protocol is what happens when the devices fail to reach the dhcp server so the address of the device is automatically set to  a fallback address like 169.254.x.x
-
-
 <img width="768" height="632" alt="Small Business Help Desk Network Lab configure DHCP wokring pt7" src="https://github.com/user-attachments/assets/2f607b0b-9e31-4b52-9a17-aa7501af71cb" />
-After troubleshooting the previous screenshot the devices where finally able to reach the dhcp server that had a static ip address which allowed them to discover the server,send an offer,send a request, and get acknowledged by the dhcp server.
 
+
+After troubleshooting the previous screenshot the devices where finally able to reach the dhcp server that had a static ip address which allowed them to discover the server,send an offer,send a request, and get acknowledged by the dhcp server.
 <img width="1340" height="759" alt="Small Business Help Desk Network Lab configure DHCP Request Sucesses" src="https://github.com/user-attachments/assets/ad6e2140-cf34-4e94-8486-0f3653b81597" />
 
 
